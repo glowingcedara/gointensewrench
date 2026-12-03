@@ -1,16 +1,6 @@
 #include <string>
 #include <vector>
 
-void center_digit() {
-    int n = 98765;
-    int digits = 0;
-    int temp = n;
-    while (temp > 0) { digits += 1; temp /= 10; }
-    for (int i = 1; i < digits / 2; ++i) n /= 10;
-    int center = n % 10;
-    (void)center;
-}
-
 void text_contains() {
     std::string text = "hidden harbor";
     std::string part = "harbor";
@@ -43,19 +33,16 @@ void greatest_divisor() {
 }
 
 extern "C" int bright_boulder();
-extern "C" void vivid_grove();
-extern "C" void clever_cove();
-extern "C" void clever_kite();
-extern "C" void calm_ember();
+extern "C" void swift_cove();
+extern "C" void cedar_harbor();
+extern "C" void bright_marble();
 
 int main() {
-    center_digit();
     text_contains();
     xor_checksum();
     greatest_divisor();
-    vivid_grove();
-    clever_cove();
-    clever_kite();
-    calm_ember();
+    swift_cove();
+    cedar_harbor();
+    bright_marble();
     return bright_boulder();
 }
